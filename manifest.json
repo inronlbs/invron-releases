@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-30T08:23:09Z",
+  "apps": {
+    "invro-forge": {
+      "name": "Invro Forge",
+      "version": "0.1.1",
+      "tag": "invro-forge-v0.1.1",
+      "platform": "windows-x64",
+      "installer_type": "nsis",
+      "silent_args": "/S",
+      "installer_filename": "Invro.Forge_0.1.1_x64-setup.exe",
+      "installer_url": "https://github.com/inronlbs/invron-releases/releases/download/invro-forge-v0.1.1/Invro.Forge_0.1.1_x64-setup.exe",
+      "sha256": "b60620ff83826749568307ef444ab56131c9a883ca49b7a3cd704ca283698648",
+      "size_bytes": 538251544
+    }
+  }
+}
