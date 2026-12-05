@@ -1,11 +1,11 @@
 {
-  "version": "1.0.9",
-  "notes": "## What's New in Invro+ v1.0.9\n\n- Silent background auto-updater with close-time install and one-click Restart to Update\n- Managed updates for Invro+ Lab apps installed through Invro+ (plus always-managed first-party Invron apps)\n- Redesigned compact file-explorer lesson resource cards with clean thumbnails and monochrome icons\n- Video player scrub bar fix, minimal center-screen control HUD, and compact 228px navigation sidebar",
-  "pub_date": "2026-12-05T20:12:13Z",
+  "version": "1.0.10",
+  "notes": "## What's New in Invro+ v1.0.10\n\n- Fixed Invro+ Lab update detection via both manifest.json and GitHub release tags\n- Fixed Lab app update badge clearing reliably after upgrades\n- Removed unused local media assets to cut desktop installer size by ~300 MB",
+  "pub_date": "2026-12-05T20:36:46Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTkJvLyt3ZkNSUWppWklHK1VGZ25XTnlydElDTnVYYmVJVUhnQW5raGl1Tjhqcm1QQnp2WmI5WWI4cTFnM1pjY013dTBUWXo5WkgvY0l0UnRPSjZxd3Fac3ltcklvdndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTAxNDM5CWZpbGU6SW52cm8rXzEuMC45X3g2NC1zZXR1cC5leGUKL00zZ2IzeFhnVC9yUmQweW5VMTgyV1Vpc1ZFMXZPYWQ2dHJGRTdpUFNPUFdCNVNRTUFWV0xLYjJ4T001UGNBaS9BQTZndmF3OGNFL3dGdy9JLzJzRFE9PQo=",
-      "url": "https://github.com/inronlbs/invron-releases/releases/download/invro-plus-v1.0.9/Invro%2B_1.0.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTkJvLyt3ZkNSUWxWa081UklUMVQ1NTUvQjM1S0krRXp2b0EzU1VHOEY5OHR2UldhL2tIcXNHOUZ2VE5zQnNUQlJKaFQwbUVJSUw2N1Jlcm9JcFpwYVlFNS9vOUNLbndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTAzMDA1CWZpbGU6SW52cm8rXzEuMC4xMF94NjQtc2V0dXAuZXhlCm4zbFFlUGhOUGpIUFNlSFdqb2wvV0NVQ3pENmlkd0QzS1BvRmxrSGZaS1ZBOWNpWlROTmUybWFrZExVMHR3RGlLUVE3L1N1SmhGM01ZcW1LVUpwV0F3PT0K",
+      "url": "https://github.com/inronlbs/invron-releases/releases/download/invro-plus-v1.0.10/Invro%2B_1.0.10_x64-setup.exe"
     }
   }
 }
