@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:36:46Z",
+  "updated_at": "2026-12-05T20:48:20Z",
   "apps": {
     "invro-forge": {
       "sha256": "b60620ff83826749568307ef444ab56131c9a883ca49b7a3cd704ca283698648",
@@ -26,16 +26,16 @@
       "version": "1.0.0"
     },
     "invro-plus": {
-      "sha256": "866b8c330d7751e53d45fe0381ded68f2d65ba33a3ffc06ddd17cf2e7a1a836a",
-      "size_bytes": 9289075,
+      "sha256": "f19e5fe431c9108d27125cbc5e450f904bdf041703681ac874454b8ed9772d65",
+      "size_bytes": 9291337,
       "name": "Invro+",
       "platform": "windows-x64",
-      "tag": "invro-plus-v1.0.10",
+      "tag": "invro-plus-v1.0.11",
       "installer_type": "nsis",
       "silent_args": "/S",
-      "installer_filename": "Invro+_1.0.10_x64-setup.exe",
-      "installer_url": "https://github.com/inronlbs/invron-releases/releases/download/invro-plus-v1.0.10/Invro%2B_1.0.10_x64-setup.exe",
-      "version": "1.0.10"
+      "installer_filename": "Invro+_1.0.11_x64-setup.exe",
+      "installer_url": "https://github.com/inronlbs/invron-releases/releases/download/invro-plus-v1.0.11/Invro%2B_1.0.11_x64-setup.exe",
+      "version": "1.0.11"
     }
   },
   "schema_version": 1

@@ -1,11 +1,11 @@
 {
-  "version": "1.0.10",
-  "notes": "## What's New in Invro+ v1.0.10\n\n- Fixed Invro+ Lab update detection via both manifest.json and GitHub release tags\n- Fixed Lab app update badge clearing reliably after upgrades\n- Removed unused local media assets to cut desktop installer size by ~300 MB",
-  "pub_date": "2026-12-05T20:36:46Z",
+  "version": "1.0.11",
+  "notes": "## What's New in Invro+ v1.0.11\n\n- Fixed Lab app update detection for pre-installed apps such as Bambu Studio via upstream GitHub releases\n- Unified multi-source update checks across manifest.json, invron-releases, and official app repos",
+  "pub_date": "2026-12-05T20:48:20Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTkJvLyt3ZkNSUWxWa081UklUMVQ1NTUvQjM1S0krRXp2b0EzU1VHOEY5OHR2UldhL2tIcXNHOUZ2VE5zQnNUQlJKaFQwbUVJSUw2N1Jlcm9JcFpwYVlFNS9vOUNLbndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTAzMDA1CWZpbGU6SW52cm8rXzEuMC4xMF94NjQtc2V0dXAuZXhlCm4zbFFlUGhOUGpIUFNlSFdqb2wvV0NVQ3pENmlkd0QzS1BvRmxrSGZaS1ZBOWNpWlROTmUybWFrZExVMHR3RGlLUVE3L1N1SmhGM01ZcW1LVUpwV0F3PT0K",
-      "url": "https://github.com/inronlbs/invron-releases/releases/download/invro-plus-v1.0.10/Invro%2B_1.0.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTkJvLyt3ZkNSUXAvWFltTEQvWFdWMW5UMDJuZTJBcjhKNDROREp6OE5yYysrRWVDalg2ZFJCVEpZZUdFUFNoTDhOOXJMMVArclBNaVBUa1V2NFRvbEM0Si8yWHcyQlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTAzNjk5CWZpbGU6SW52cm8rXzEuMC4xMV94NjQtc2V0dXAuZXhlCjd5cnRsNWpCRlhOVEpscVhISThYVHIxVlRoZnRNczRwdDlMYzFTTGQ0NXg1RCtza1p3WDJmaFJpSXhKTk1LUlluMGp6RmpEV0lrc1JaM2hqcno0SENBPT0K",
+      "url": "https://github.com/inronlbs/invron-releases/releases/download/invro-plus-v1.0.11/Invro%2B_1.0.11_x64-setup.exe"
     }
   }
 }
