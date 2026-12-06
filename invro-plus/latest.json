@@ -1,11 +1,11 @@
 {
-  "version": "1.0.11",
-  "notes": "## What's New in Invro+ v1.0.11\n\n- Fixed Lab app update detection for pre-installed apps such as Bambu Studio via upstream GitHub releases\n- Unified multi-source update checks across manifest.json, invron-releases, and official app repos",
-  "pub_date": "2026-12-05T20:48:20Z",
+  "version": "1.0.12",
+  "notes": "- In-Viewer Chapter Lab Apps: lower-bar circular app dock with dark green active border, All-Apps '+' picker, drag-to-remove gestures, and shared-origin zoom transitions\n- Redesigned Arlo AI Studio & Dashboards: split-pane workbench, chapter-titled grounding tiles, blueprint presets, Asymmetric Bento Teacher & Smartboard consoles\n- Lab & Navigation Polish: sticky Library session memory, removed starter studio templates, rounded ESP32 Simulator icon, strict registry version detection, and reliable window close handling",
+  "pub_date": "2026-12-06T00:48:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTkJvLyt3ZkNSUXAvWFltTEQvWFdWMW5UMDJuZTJBcjhKNDROREp6OE5yYysrRWVDalg2ZFJCVEpZZUdFUFNoTDhOOXJMMVArclBNaVBUa1V2NFRvbEM0Si8yWHcyQlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTAzNjk5CWZpbGU6SW52cm8rXzEuMC4xMV94NjQtc2V0dXAuZXhlCjd5cnRsNWpCRlhOVEpscVhISThYVHIxVlRoZnRNczRwdDlMYzFTTGQ0NXg1RCtza1p3WDJmaFJpSXhKTk1LUlluMGp6RmpEV0lrc1JaM2hqcno0SENBPT0K",
-      "url": "https://github.com/inronlbs/invron-releases/releases/download/invro-plus-v1.0.11/Invro%2B_1.0.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTkJvLyt3ZkNSUXUxT3JSdXBNTHhRMHZUT3BvTlk2K1M2ZFc5dkpsR09JK0JXaEUwRjdRZUxnMVRrVGlsbFUzWXVYZTVJQUNwMVdnRHFlTGcwMDIvSDFHSHIrMG1zZFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTE4MTM0CWZpbGU6SW52cm8rXzEuMC4xMl94NjQtc2V0dXAuZXhlClhPdmp5WG5wQU56TzNHNmo2ZjFsNzZBeUh3dE5sM296KzNiMVdsSTVFL3gzVDNOMUg0YU1xT1g4MG10RXpmcHZpZjNabzIvZGQycXEzL1JERVM1TEFRPT0K",
+      "url": "https://github.com/inronlbs/invron-releases/releases/download/invro-plus-v1.0.12/Invro%2B_1.0.12_x64-setup.exe"
     }
   }
 }
